@@ -1,5 +1,12 @@
 # Gobble or Gone — A Turkey's Thanksgiving Escape
 
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/promanusia37/turkey-escape-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/promanusia37/turkey-escape-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+Built for the [make.fun bounty](https://make.fun/bounty/turkey-run-game-01) — “Make the best turkey escape game”.
+
+
 Thanksgiving dinner is at 6. Pip the turkey has other plans.
 
 **Gobble or Gone** is a complete, original 2D canvas runner that plays
